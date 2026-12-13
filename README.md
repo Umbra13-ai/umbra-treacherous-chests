@@ -18,6 +18,7 @@ Problems and ideas are welcome as GitHub issues. It is planned to be folded into
 
 - Demeo on PC with BepInEx 5. Tested with Demeo 1.42 (PC VR) and BepInEx 5.4.22.
 - Works on its own, or alongside other mods such as HouseRules rulesets.
+- Version 0.2.2 has been played in several games, including multiplayer games. See the [changelog](CHANGELOG.md).
 
 ## Installation
 
